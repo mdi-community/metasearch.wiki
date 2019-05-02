@@ -26,15 +26,15 @@ Common container for holding a result from a repository, include:
 A result object might look like:
 ```JavaScript
 {
-  "totalMatches": 123,  // total number of records matching the query
-  "length": 20,         // number of records in this set of results
-  "begin": 0,           // index/sequence number of the first record in this result
+  "totalMatches": 123,  // total number of matched records
+  "length": 20,         // number of records in this set
+  "begin": 0,           // index/sequence number of the first record
   "search": {
-    "text": "...",             // the text this search was looking for
-    "restrictions": { "..." }  // the constraints/facets affecting the returned results
+    "text": "...",             // text this search was looking for
+    "restrictions": { "..." }  // the constraints on the returned results
   },
   "next":  "https://...",  // url for retrieving the next set of results (optional)
-  "results": [ { "..." }, { "..." }, { "..." } ]  // an array containing the returned results
+  "results": [ { "..." }, { "..." }, { "..." } ]  // array containing the results
 }
 ```
 A common container for encapsulating a single matched record would be in each of the array entries. This might look like:

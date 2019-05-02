@@ -33,3 +33,14 @@ A result object might look like:
 }
 ```
 A common container for encapsulating a single matched record would be in each of the array entries. This might look like:
+```
+{
+  "id": "5c9e7a53de363b00017b6bc5",
+  "name": "Common Material Name",
+  "description": "Friendly free text description where available",
+  "author": { "name": "Author Name", "orcid": "ORCID ID" },
+  "elements": "C H Ru",
+  "native": { "object": "contains native representations", "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C" }
+}
+```
+where the ID field is a unique identifier for the result, the elements are optional and give the elements in the sample/material/chemical system. Many of these elements could be enhanced through the use of JSON-LD.

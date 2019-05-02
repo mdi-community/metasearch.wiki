@@ -38,7 +38,7 @@ A result object might look like:
 }
 ```
 A common container for encapsulating a single matched record would be in each of the array entries. This might look like:
-```
+```json
 {
   "id": "5c9e7a53de363b00017b6bc5",
   "name": "Common Material Name",

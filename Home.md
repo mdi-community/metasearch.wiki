@@ -27,13 +27,13 @@ A result object might look like:
 ```
 {
   "totalMatches": 123,  // total number of records matching the query
-  "pageLength": 20,     // number of records in this page of results
+  "length": 20,         // number of records in this set of results
   "begin": 0,           // index/sequence number of the first record in this result
   "search": {
     "text": ...,             // the text this search was looking for
     "restrictions": { ... }  // the constraints/facets affecting the returned results
   },
-  "nextPage":  "https://...",  // url for retrieving the next page of results (optional)
+  "next":  "https://...",  // url for retrieving the next set of results (optional)
   "results": [ { ... }, { ... }, ... ]  // an array containing the returned results
 }
 ```

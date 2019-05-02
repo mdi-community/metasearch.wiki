@@ -29,7 +29,7 @@ A result object might look like:
   "matches": 42,          // total number of records matching the query
   "limit": 2,             // number of records in this page of results
   "offset": 0,            // index/sequence number of the first record in this result
-  "nextPage":  "https://....",     // url for retrieving the next page of results
+  "nextPage":  "https://....",     // url for retrieving the next page of results (optional)
   "results": [ { ... }, { ... } ]
 }
 ```

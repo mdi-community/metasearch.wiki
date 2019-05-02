@@ -39,8 +39,11 @@ A common container for encapsulating a single matched record would be in each of
   "name": "Common Material Name",
   "description": "Friendly free text description where available",
   "author": { "name": "Author Name", "orcid": "ORCID ID" },
-  "elements": "C H Ru",
-  "native": { "object": "contains native representations", "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C" }
+  "elements": "C 8 H 10 N 4 O 2",
+  "native": {
+    "object": "contains native representations",
+    "smiles": "Cn1cnc2c1c(=O)n(C)c(=O)n2C"
+  }
 }
 ```
-where the ID field is a unique identifier for the result, the elements are optional and give the elements in the sample/material/chemical system. Many of these elements could be enhanced through the use of JSON-LD.
+where the ID field is a unique identifier for the result, the elements are optional and give the elements in the sample/material/chemical system with optional proportions. Many of these elements could be enhanced through the use of JSON-LD.

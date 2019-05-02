@@ -23,4 +23,13 @@ Common container for holding a result from a repository, include:
  * set of 
  * (anything else?)
 
-Common container for encapsulating a single matched record (?)
+A result object might look like:
+```
+{
+  "matches": 42,
+  "limit": 2,
+  "offset": 0,
+  "results": [ { ... }, { ... } ]
+}
+```
+A common container for encapsulating a single matched record would be in each of the array entries. This might look like:
